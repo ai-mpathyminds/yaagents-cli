@@ -3,7 +3,7 @@
 
 """NFR-CLI-1 cross-cutting hardening tests.
 
-Covers acceptance criteria from WI-1yaa.NFR-CLI-1:
+Covers acceptance criteria from :
   - validate-response: .. traversal → exit 1
   - validate-response: 5 MB within limit; 11 MB → exit 1
   - conformance-test:  file:// scheme → exit 1 "scheme must be http or https"

@@ -39,7 +39,7 @@ path = "src/yaagents_cli/__about__.py"
 packages = ["src/yaagents_cli"]
 # _schemas/ is under src/yaagents_cli/ so packages= already bundles it;
 # force-include was redundant and caused a duplicate-path error in hatchling ≥1.27.
-# Removed at WI-2yaa.REL-1 (platform-engineer packaging fix, 2026-06-02).
+# Removed at (platform-engineer packaging fix, 2026-06-02).
 
 # ── ruff ─────────────────────────────────────────────────────────────────────
 [tool.ruff]

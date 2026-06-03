@@ -3,7 +3,7 @@
 
 """validate-openapi logic for yaagents-cli.
 
-Three checks per WI-1yaa.CLI-2:
+Three checks per :
   (a) x-yaagents metadata present + well-formed on agentic operations
   (b) each declared vendor Content-Type matches the §4 normative table
   (c) schema $ref values that point to schemas/v0.1 files resolve on disk

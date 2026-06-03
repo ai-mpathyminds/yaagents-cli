@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 AimpathyMinds
 
-"""Tests for WI-2yaa.CLI-CONF: yaagents conformance-test v0.2.
+"""Tests for : yaagents conformance-test v0.2.
 
 Covers:
   - Profile header assertion (v0.2 enforced; v0.1 gateway → profile-mismatch FAIL)
@@ -10,7 +10,7 @@ Covers:
   - Always-on token-validator assertion (10/10 probes → 403)
   - 10-row Content-Type matrix in ConformanceResult.matrix
   - Summary table rendered in CLI output
-  - All PI1-yaa SPEC-5 regression checks (5 existing checks preserved)
+
   - ≥85% coverage on the conformance command path
 """
 
@@ -246,7 +246,7 @@ def _make_pass_side_effects(
     )
 
 
-# ── individual-check unit tests (PI1-yaa regression) ─────────────────────────
+# ── individual-check unit tests () ─────────────────────────
 
 
 class TestCheckProfileHeader:

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 AimpathyMinds
 
-"""Tests for yaagents validate-openapi (WI-1yaa.CLI-2).
+"""Tests for yaagents validate-openapi ( ).
 
 AC:
   - Passes on openapi/yaagents-response-profile.yaml
