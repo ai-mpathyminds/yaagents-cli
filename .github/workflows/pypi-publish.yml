@@ -122,8 +122,8 @@ jobs:
       - name: Install from TestPyPI (with pypi.org for deps)
         run: |
           pip install \
-            --index-url https://test.pypi.org/simple/ \
-            --extra-index-url https://pypi.org/simple/ \
+            --index-url https://pypi.org/simple/ \
+            --extra-index-url https://test.pypi.org/simple/ \
             "yaagents-cli==${{ steps.ver.outputs.version }}"
 
       - name: Smoke-test profile declaration + license
@@ -133,7 +133,7 @@ jobs:
           from yaagents_cli import __version__ as lv
           from yaagents_cli.__about__ import __profile__ as lp
 
-          assert lp == "v0.2", f"profile mismatch: {lp}"
+          assert lp == "v0.3", f"profile mismatch: {lp}"
           print(f"OK  version={lv}  profile={lp}")
 
           meta = im.metadata("yaagents-cli")
@@ -142,9 +142,9 @@ jobs:
               f"yaagents-cli: License={lic!r} — expected Apache-2.0 (ADR PI2-yaa-0003)"
           urls = meta.get_all("Project-URL") or []
           assert any(
-              "Supports-YAAgents-Profile" in u and "v0.2" in u for u in urls
-          ), f"yaagents-cli: Supports-YAAgents-Profile: v0.2 not found. Project-URLs={urls}"
-          print(f"PASS  yaagents-cli  License={lic}  Supports-YAAgents-Profile: v0.2")
+              "Supports-YAAgents-Profile" in u and "v0.3" in u for u in urls
+          ), f"yaagents-cli: Supports-YAAgents-Profile: v0.3 not found. Project-URLs={urls}"
+          print(f"PASS  yaagents-cli  License={lic}  Supports-YAAgents-Profile: v0.3")
           EOF
 
       - name: Smoke-test CLI entrypoint
