@@ -27,7 +27,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/ai-mpathyminds/yaagents"
-"Supports-YAAgents-Profile" = "https://github.com/ai-mpathyminds/yaagents/blob/v0.3.0/spec/agentic-rest-profile.md"
+"Supports-YAAgents-Profile" = "v0.3"
 
 [project.scripts]
 yaagents = "yaagents_cli:main"
@@ -39,7 +39,7 @@ path = "src/yaagents_cli/__about__.py"
 packages = ["src/yaagents_cli"]
 # _schemas/ is under src/yaagents_cli/ so packages= already bundles it;
 # force-include was redundant and caused a duplicate-path error in hatchling ≥1.27.
-# Removed at (platform-engineer packaging fix, 2026-06-02).
+# Removed at WI-2yaa.REL-1 (platform-engineer packaging fix, 2026-06-02).
 
 # ── ruff ─────────────────────────────────────────────────────────────────────
 [tool.ruff]

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 AimpathyMinds
 
-"""conformance-test for (extends ).
+"""conformance-test for WI-2yaa.CLI-CONF (extends WI-1yaa.CLI-4).
 
 Exercises the live YAAgents gateway at ``<base-url>``, asserting:
 
@@ -59,7 +59,7 @@ _CORR_ID_SENTINEL = "yaagents-conformance-test-id"
 _REQUEST_TIMEOUT = 10  # seconds
 
 # Schema directory — v0.2 (frozen v0.1 schemas kept at _schemas/v0.1/ for
-# conformance now validates against v0.2 schemas).
+# PI1-yaa regression; conformance now validates against v0.2 schemas).
 _SCHEMA_DIR = pathlib.Path(__file__).parent / "_schemas" / "v0.2"
 
 # PRD §4 normative matrix (10 rows): (http_status, expected_content_type)
