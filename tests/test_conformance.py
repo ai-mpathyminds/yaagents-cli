@@ -10,7 +10,7 @@ Covers:
   - Always-on token-validator assertion (10/10 probes → 403)
   - 10-row Content-Type matrix in ConformanceResult.matrix
   - Summary table rendered in CLI output
-  - All PI1-yaa SPEC-5 regression checks (5 existing checks preserved)
+  - All v0.1 SPEC-5 regression checks (5 existing checks preserved)
   - ≥85% coverage on the conformance command path
 """
 
